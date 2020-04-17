@@ -98,5 +98,7 @@ Opcionalmente, crie um objeto Split:
 $split = new KryptonPay\Api\Split();
 $split->setDocument('');
 $split->setValue(1.00);
-$split->setTax(1.00);
+//Value or Tax
+//$split->setTax(1.00);
+$transaction->addSplit($split);
 ```
