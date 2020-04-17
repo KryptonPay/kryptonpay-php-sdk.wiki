@@ -70,7 +70,7 @@ $payerAddress->setCityName('Belo Horizonte');
 $payerAddress->setCountryName('Brasil');
 
 $payer = new KryptonPay\Api\Payer();
-$payer->setType(ApiContext::PERSON_NATURAL);
+$payer->setType(KryptonPay\Api\ApiContext::PERSON_NATURAL);
 $payer->setBirthDate('1995-08-06');
 $payer->setName('Nome Pagador');
 $payer->setIdentity('12345678911');
