@@ -7,7 +7,7 @@
 
 **Usando o SDK**
 
-1. [[ Primeira chamda | Iniciando-a-primeira-chamada ]]
+1. [[ Primeira chamada | Iniciando-a-primeira-chamada ]]
 
 
 **Links Externos**
