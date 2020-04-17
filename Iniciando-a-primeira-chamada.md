@@ -91,3 +91,12 @@ $item->setUnitPrice(1.0);
 $item->setQuantity(1);
 $transaction->addItem($item); 
 ```
+
+Opcionalmente, crie um objeto Split:
+
+```php
+$split = new KryptonPay\Api\Split();
+$split->setDocument('');
+$split->setValue(1.00);
+$split->setTax(1.00);
+```
