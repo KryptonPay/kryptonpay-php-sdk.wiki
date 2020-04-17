@@ -96,7 +96,7 @@ $transaction->addItem($item);
 
 ```php
 $split = new KryptonPay\Api\Split();
-$split->setDocument('');
+$split->setDocument('12345678911');
 $split->setValue(1.00);
 //Value or Tax
 //$split->setTax(1.00);
