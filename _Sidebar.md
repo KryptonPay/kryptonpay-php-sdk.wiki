@@ -12,4 +12,4 @@
 
 **Links Externos**
 * [PHP Source](https://github.com/KryptonPay/kryptonpay-php-sdk)
-* [Relatar problemas](https://github.com/paypal/PayPal-PHP-SDK/issues)
+* [Relatar problemas](https://github.com/KryptonPay/kryptonpay-php-sdk/issues)
