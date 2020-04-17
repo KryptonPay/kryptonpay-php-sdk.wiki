@@ -47,4 +47,4 @@ Generating autoload files
 
 ```
 
-#### 4. É isso aí. Você tem o PayPal PHP SDK instalado!
+#### 4. É isso aí. Você tem o Krypton Pay PHP SDK instalado!
