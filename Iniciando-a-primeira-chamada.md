@@ -81,3 +81,13 @@ $payer->setAddress($payerAddress);
 $transaction->setPayer($payer);
 ```
 
+Crie um objeto item:
+
+```php
+$item = new KryptonPay\Api\Item();
+$item->setCode('0001');
+$item->setDescription('Item nome');
+$item->setUnitPrice(1.0);
+$item->setQuantity(1);
+$transaction->addItem($item); 
+```
