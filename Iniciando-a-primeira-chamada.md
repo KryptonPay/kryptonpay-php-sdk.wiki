@@ -155,7 +155,7 @@ Inclua a transação no contexto da API e inicie a chamada de transação passan
 // After Step 4
 try {
     $apiContext->setTransaction($transaction);
-    return KryptonPay::createPayment($apiContext);
+    return KryptonPay\Api\KryptonPay::createPayment($apiContext);
 }
 catch (\Exception $e) {
     // This will print the detailed information on the exception.
