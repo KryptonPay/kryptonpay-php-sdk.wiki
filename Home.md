@@ -14,4 +14,4 @@ Abaixo estão alguns links rápidos para você chegar mais rápido.
 
 ## Primeiro passo
 
-* [Instalação]()
+* [Instalação](https://github.com/KryptonPay/kryptonpay-php-sdk/wiki/Instala%C3%A7%C3%A3o)
