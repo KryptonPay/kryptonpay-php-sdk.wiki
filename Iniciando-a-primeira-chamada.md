@@ -147,6 +147,21 @@ $creditCard->setAddress($cardholderAddress);
 $this->transaction->setCreditCard($creditCard);
 ```
 
+#### 5. Criando uma chamada
 
+Inclua a transação no contexto da API e inicie a chamada de transação passando o objeto contexto:
+
+```php
+// After Step 4
+try {
+    $apiContext->setTransaction($transaction);
+    return KryptonPay::createPayment($apiContext);
+}
+catch (\Exception $e) {
+    // This will print the detailed information on the exception.
+    //REALLY HELPFUL FOR DEBUGGING
+    echo $ex->getData();
+}
+```
 
 
