@@ -2,7 +2,7 @@ Depois de concluir a instalação , você poderá fazer a primeira chamada. Para
 
 ### Instruções
 
-Primeiro, crie um arquivo ``first.php`` no local raiz do projeto. Como alternativa, você pode copiar o arquivo completo [aqui]().
+Primeiro, crie um arquivo ``first.php`` no local raiz do projeto. Como alternativa, você pode copiar o arquivo completo [aqui](https://gist.github.com/KryptonPay/69798dbc97e9f498c86ad0b280eca243).
 
 #### 1. Carregando o pacote SDK
 
