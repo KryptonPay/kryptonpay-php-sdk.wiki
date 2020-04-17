@@ -4,15 +4,15 @@ Atualmente, o Krypton Pay PHP SDK está disponível em [Packagist](https://packa
 
 ## Instruções
 
-1. Baixe o [Composer](https://getcomposer.org/) se ainda não estiver instalado.
+#### 1. Baixe o [Composer](https://getcomposer.org/) se ainda não estiver instalado.
 
-2. Vá para o diretório de seu projeto. Se você não tiver um, basta criar um diretório.
+#### 2. Vá para o diretório de seu projeto. Se você não tiver um, basta criar um diretório.
 
 ```shell
 $ cd project
 ```
 
-3. Execute o comando de instalação do SDK via _composer_
+#### 3. Execute o comando de instalação do SDK via _composer_
 
 ```shell
 $ composer require kryptonpay/kryptonpay-php-sdk
@@ -47,6 +47,4 @@ Generating autoload files
 
 ```
 
-#### É isso aí. Você tem o PayPal PHP SDK instalado!
-
-
+#### 4. É isso aí. Você tem o PayPal PHP SDK instalado!
