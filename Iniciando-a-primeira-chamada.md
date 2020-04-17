@@ -144,7 +144,7 @@ $creditCard->setSecurityCode('111');
 $creditCard->setMonthExpiration('01');
 $creditCard->setYearExpiration('25');
 $creditCard->setAddress($cardholderAddress);
-$this->transaction->setCreditCard($creditCard);
+$transaction->setCreditCard($creditCard);
 ```
 
 #### 5. Criando uma chamada
