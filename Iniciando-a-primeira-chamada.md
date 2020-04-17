@@ -45,7 +45,7 @@ $apiContext->setIsSandbox(true);
 
 #### 4. Crie uma transação
 
-Inicie uma transação incluindo os dados mencionados aqui:
+4.1 Inicie uma transação incluindo os dados mencionados aqui:
 
 ```php
 // After Step 3
@@ -56,7 +56,7 @@ $transaction->setApplication(1);
 $transaction->setReference('0001');
 ```
 
-Crie um objeto pagador:
+4.2 Crie um objeto pagador:
 
 ```php
 $payerAddress = new KryptonPay\Api\Address();
@@ -81,7 +81,7 @@ $payer->setAddress($payerAddress);
 $transaction->setPayer($payer);
 ```
 
-Crie um objeto item:
+4.3 Crie um objeto item:
 
 ```php
 $item = new KryptonPay\Api\Item();
@@ -92,7 +92,7 @@ $item->setQuantity(1);
 $transaction->addItem($item); 
 ```
 
-**Opcionalmente**, crie um objeto Split:
+4.4 **Opcionalmente**, crie um objeto Split:
 
 ```php
 $split = new KryptonPay\Api\Split();
@@ -103,7 +103,7 @@ $split->setValue(1.00);
 $transaction->addSplit($split);
 ```
 
-Crie um objeto com o método de pagamento escolhido:
+4.5 Crie um objeto com o método de pagamento escolhido:
 
 * Boleto bancário
 
