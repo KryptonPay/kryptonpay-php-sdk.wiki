@@ -32,7 +32,6 @@ Forneça o Token de acesso. Substitua o dado por seu Token, que pode ser obtido 
 // After Step 1
 $apiContext = new KryptonPay\Api\ApiContext();
 $apiContext->setApiToken('eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c');
-$apiContext->setIsSandbox(true);
 ```
 
 #### 3. Ambiente
@@ -42,5 +41,17 @@ Forneça o qual ambiente a chamada deverá ser executada:
 ```php
 // After Step 2
 $apiContext->setIsSandbox(true);
+```
+
+#### 3. Crie uma transação
+
+Forneça o qual ambiente a chamada deverá ser executada:
+
+```php
+// After Step 2
+$this->transaction->setPaymentType($paymentMethod);
+        $this->transaction->setIsQuickSale(false);
+        $this->transaction->setApplication(self::ID_APPLICATION_RENOVACAO_ONLINE);
+        $this->transaction->setReference(Arr::get($paymentData, 'payment.idOrder'));
 ```
 
