@@ -23,6 +23,6 @@ $ cd project
 $ unzip kryptonpay-php-sdk-*.zip -d /path/to/directory
 ```
 
-#### 4. É isso aí. Você tem o PayPal PHP SDK instalado!
+#### 4. É isso aí. Você tem o Krypton Pay PHP SDK instalado!
 
 
