@@ -102,3 +102,26 @@ $split->setValue(1.00);
 //$split->setTax(1.00);
 $transaction->addSplit($split);
 ```
+
+Crie um objeto com o método de pagamento escolhido:
+
+* Boleto bancário
+
+```php
+$slipBank = new KryptonPay\Api\Slip();
+$slipBank->setValue(1.00);
+$slipBank->setInstruction('Pagar em qualquer correspondente bancário');
+$slipBank->setDueDate(2050-01-01);
+$slipBank->addObservation('Observação 01');
+$slipBank->addObservation('Observação 02');
+
+$transaction->setSlip($slipBank);
+```
+
+* Cartão de Crédito
+
+
+
+
+
+
