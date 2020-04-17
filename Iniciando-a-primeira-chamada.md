@@ -111,7 +111,7 @@ Crie um objeto com o método de pagamento escolhido:
 $slipBank = new KryptonPay\Api\Slip();
 $slipBank->setValue(1.00);
 $slipBank->setInstruction('Pagar em qualquer correspondente bancário');
-$slipBank->setDueDate(2050-01-01);
+$slipBank->setDueDate('2050-01-01');
 $slipBank->addObservation('Observação 01');
 $slipBank->addObservation('Observação 02');
 
@@ -120,7 +120,32 @@ $transaction->setSlip($slipBank);
 
 * Cartão de Crédito
 
+```php
+$cardholderAddress = new KryptonPay\Api\Address();
+$cardholderAddress->setStreet('Rua A');
+$cardholderAddress->setNumber('1');
+$cardholderAddress->setDistrict('Bairro');
+$cardholderAddress->setZipCode('12345678');
+$cardholderAddress->setComplement('Complemento');
+$cardholderAddress->setStateInitials('MG');
+$cardholderAddress->setCityName('Belo Horizonte');
+$cardholderAddress->setCountryName('Brasil');
 
+$creditCard = new KryptonPay\Api\CreditCard();
+$creditCard->setValue(5.00);
+$creditCard->setNumberInstallments(1);
+$creditCard->setExpirationDate('2050-01-01');
+$creditCard->setSaleDescription('LOJA*TESTE*COMPRA-123');
+$creditCard->setCardNumber('1111222233334444');
+$creditCard->setFirstName('John');
+$creditCard->setLastName('Doe');
+$creditCard->setCardholder('John Doe');
+$creditCard->setSecurityCode('111');
+$creditCard->setMonthExpiration('01');
+$creditCard->setYearExpiration('25');
+$creditCard->setAddress($cardholderAddress);
+$this->transaction->setCreditCard($creditCard);
+```
 
 
 
