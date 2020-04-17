@@ -55,3 +55,29 @@ $transaction->setIsQuickSale(false);
 $transaction->setApplication(1);
 $transaction->setReference('0001');
 ```
+
+Crie um objeto pagador:
+
+```php
+$payerAddress = new KryptonPay\Api\Address();
+$payerAddress->setStreet('Rua A');
+$payerAddress->setNumber('1');
+$payerAddress->setDistrict('Bairro');
+$payerAddress->setZipCode('12345678');
+$payerAddress->setComplement('Complemento');
+$payerAddress->setStateInitials('MG');
+$payerAddress->setCityName('Belo Horizonte');
+$payerAddress->setCountryName('Brasil');
+
+$payer = new KryptonPay\Api\Payer();
+$payer->setType(ApiContext::PERSON_NATURAL);
+$payer->setBirthDate('1995-08-06');
+$payer->setName('Nome Pagador');
+$payer->setIdentity('12345678911');
+$payer->setEmail('usuario@provedor.com');
+$payer->setPhone('31999999999');
+$payer->setAddress($payerAddress);
+
+$transaction->setPayer($payer);
+```
+
