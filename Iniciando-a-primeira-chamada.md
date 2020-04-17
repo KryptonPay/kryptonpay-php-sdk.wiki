@@ -92,7 +92,7 @@ $item->setQuantity(1);
 $transaction->addItem($item); 
 ```
 
-Opcionalmente, crie um objeto Split:
+**Opcionalmente**, crie um objeto Split:
 
 ```php
 $split = new KryptonPay\Api\Split();
