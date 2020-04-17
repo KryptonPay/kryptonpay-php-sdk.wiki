@@ -43,15 +43,15 @@ Forneça o qual ambiente a chamada deverá ser executada:
 $apiContext->setIsSandbox(true);
 ```
 
-#### 3. Crie uma transação
+#### 4. Crie uma transação
 
-Forneça o qual ambiente a chamada deverá ser executada:
+Inicie uma transação incluindo os dados mencionados aqui:
 
 ```php
-// After Step 2
-$this->transaction->setPaymentType($paymentMethod);
-        $this->transaction->setIsQuickSale(false);
-        $this->transaction->setApplication(self::ID_APPLICATION_RENOVACAO_ONLINE);
-        $this->transaction->setReference(Arr::get($paymentData, 'payment.idOrder'));
+// After Step 3
+$transaction = new KryptonPay\Api\Transaction();
+$transaction->setPaymentType(KryptonPay\Api\ApiContext::SLIPBANK);
+$transaction->setIsQuickSale(false);
+$transaction->setApplication(1);
+$transaction->setReference('0001');
 ```
-
