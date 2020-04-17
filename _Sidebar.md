@@ -10,6 +10,6 @@
 1. [[ Primeira chamda | Iniciando-a-primeira-chamada ]]
 
 
-**External Links**
-* [PHP Source Documentation](https://github.com/KryptonPay/kryptonpay-php-sdk)
-* [Report issues](https://github.com/paypal/PayPal-PHP-SDK/issues)
+**Links Externos**
+* [PHP Source](https://github.com/KryptonPay/kryptonpay-php-sdk)
+* [Relatar problemas](https://github.com/paypal/PayPal-PHP-SDK/issues)
