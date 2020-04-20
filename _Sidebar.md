@@ -9,7 +9,6 @@
 
 1. [[ Primeira chamada | Iniciando-a-primeira-chamada ]]
 
-
 **Links Externos**
 * [PHP Source](https://github.com/KryptonPay/kryptonpay-php-sdk)
 * [Relatar problemas](https://github.com/KryptonPay/kryptonpay-php-sdk/issues)
